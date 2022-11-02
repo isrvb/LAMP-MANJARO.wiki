@@ -1,4 +1,11 @@
-Welcome to the LAMP-MANJARO wiki!
+LAMP es el acrónimo de Linux, Apache, MariaDB y PHP.
+
+Versiones que se instalarán:
+
+    Apache/2.4.46
+    MariaDB 10.5.9
+    PHP 8.0.2
+    phpMyAdmin 5.1.0
 
 1.- Actualizar el sistema
 
